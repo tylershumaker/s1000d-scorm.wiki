@@ -57,16 +57,21 @@ instructions for running the Toolkit from the command line:
 Confirmation messages will be displayed when the Toolkit processing completes successfully.
 #### 4.4.1. SCORM Command
 
-Here is the command syntax for the SCORM output: 
-java –jar Toolkit.jar “<scpm location>” “<resource package directory>” <–scormflash | –scormhtml> “<output directory>”
+Here is the command syntax for the SCORM output:  
 
-SCORM examples:
+java –jar Toolkit.jar “<scpm_location>” “<resource_package_directory>” <–scormflash | –scormhtml> “<output_directory>”
+
+or  
+
+java –jar Toolkit.jar "<scpm_location>" "<resource_package_directory>" <–scormflash | –scormhtml> "<output_directory>" "<xAPI_endpoint_URL>" "<xAPI_Username:xAPI_Password>"
+
+**SCORM examples:**
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – scormflash
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – scormhtml "C:\myFolder"
 
-xAPI examples (use only if configuring an xAPI endpoint) :
+**xAPI examples (use only if configuring an xAPI endpoint) :**
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – scormhtml "C:\myFolder" "https://lrs.org/xapi/" "user:password"
 
