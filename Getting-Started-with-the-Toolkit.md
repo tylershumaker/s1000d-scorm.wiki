@@ -2,7 +2,7 @@
 
 ### 3.1. System Requirements
 
-The Toolkit is written in Java and requires Java SE 8 or 11 (JRE) to be installed to execute the
+The Toolkit is written in Java and requires Java SE 8 or newer (JRE) to be installed to execute the
 application and the Java code.
 
 ### 3.2. Setup and Installation
@@ -122,46 +122,21 @@ This GUI was implemented to give the developer a feel for the
 functionality of the Toolkit and is not designed to be integrated within a
 vendor application.
 
-conf The conf directory contains the Apache Commons Chain Catalog XML
-document.
-
-doc The doc directory contains the JavaDoc files.
-
-examples The example directory contains the S1000D example bike data. Examples
-exist for both 4.0 and 4.1 bike data.
-
-The bike_resource_package directory contains the data module resource
-XML files for the Bike demonstration project. It also contains all image
-files referenced by the resource XML files.
-
-The bike_SCPM directory contains the S1000D SCPM for the Bike
-demonstration project.
-
-lib The lib directory contains libraries required by the executable. The
-directory includes jars for the Apache Commons Chain. It also includes
-jars for parsing, manipulating and outputting XML.
-
-logs The logs directory contains output logs for Toolkit executions.
-
-mobiApp The mobiApp directory contains CSS and JavaScript files needed for the
-mobile web application output.
-
-pdfCSS The pdfCSS directory contains the CSS files needed for the PDF output.
-
-mobile The mobile directory contains the mobile web application output content
-created by the Toolkit.
-
-resources The resources directory contains miscellaneous resource file.
-
-src The src directory contains the Java source code.
-
-ViewerApplication The ViewerApplication directory contains the .xslt, .css and other files
-needed to render the S1000D data modules in a browser.
-
-xsd The xsd directory contains the ADL and LOM XML Schema files.
-
-xsl The xsl directory contains the stylesheet that converts the SCPM to an
-imsmanifest.xml file.
+**Directory** | **Description**
+---|---
+conf | The conf directory contains the Apache Commons Chain Catalog XML document.
+doc | The doc directory contains the JavaDoc files.
+examples | The example directory contains the S1000D example bike data. Examples exist for both 4.0 and 4.1 bike data. The bike_resource_package directory contains the data module resource XML files for the Bike demonstration project. It also contains all image files referenced by the resource XML files. The bike_SCPM directory contains the S1000D SCPM for the Bike demonstration project.
+lib | The lib directory contains libraries required by the executable. The directory includes jars for the Apache Commons Chain. It also includes jars for parsing, manipulating and outputting XML.
+logs | The logs directory contains output logs for Toolkit executions.
+mobiApp | The mobiApp directory contains CSS and JavaScript files needed for the mobile web application output.
+pdfCSS | The pdfCSS directory contains the CSS files needed for the PDF output.
+mobile | The mobile directory contains the mobile web application output content created by the Toolkit.
+resources | The resources directory contains miscellaneous resource file.
+src | The src directory contains the Java source code.
+ViewerApplication | The ViewerApplication directory contains the .xslt, .css and other files needed to render the S1000D data modules in a browser.
+xsd | The xsd directory contains the ADL and LOM XML Schema files.
+xsl | The xsl directory contains the stylesheet that converts the SCPM to an imsmanifest.xml file.
 
 ### 3.3. Try the Toolkit
 
