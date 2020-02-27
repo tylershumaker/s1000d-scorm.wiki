@@ -11,11 +11,12 @@ The content package contains many graphics that serve as interface elements. The
 header, footer and navigation graphics. The process to modify one of these graphics so that an
 output course is published with a different look is very easy.
 
-You need to know which graphic(s) you need to change. Figure 6.1 shows the interface elements
+You need to know which graphic(s) you need to change. **Figure 6.1** shows the interface elements
 for the header and footer in the output course. The following table provides their filenames and
 purpose.
 
-Fig. 6.1: Interface Elements
+![Page-40-Image-23](uploads/e992a0978418715e34d671e0b0edd1ca/Page-40-Image-23.png)  
+**Fig. 6.1: Interface Elements**
 
 Key | Graphic Name | Graphic Description
 ---|---|---
@@ -30,14 +31,10 @@ Key | Graphic Name | Graphic Description
 
 To replace these graphics with new ones, use this procedure:
 
-    Navigate to s1000DToolkit1.0/ViewerApplication/app/images and fetch the images you
-    wish to replace.
-    Using these graphics as a template for content and size, create new graphics for your
-    interface using your organization’s logo, name, colors, etc.
-    Replace the existing graphics with the new ones in the app/images folder. The
-    replacement graphics must have the exact same filename and type as the original.
-    Rebuild the JARs and republish the course using the procedure in section 6.5, Rebuilding
-    JARs and Republishing Course.
+1. Navigate to s1000DToolkit1.0/ViewerApplication/app/images and fetch the images you wish to replace.
+1. Using these graphics as a template for content and size, create new graphics for your interface using your organization’s logo, name, colors, etc.
+1. Replace the existing graphics with the new ones in the app/images folder. The replacement graphics must have the exact same filename and type as the original.
+1. Rebuild the JARs and republish the course using the procedure in section 6.5, Rebuilding JARs and Republishing Course.
 
 #### 6.1.1. Changing Interface Elements with Different Filename or Type
 
@@ -89,12 +86,9 @@ See also: http://commons.apache.org/chain/cookbook.html
 After any modification is made, you will need to build new Toolkit jars and republish the output.
 For rebuilding and republishing, follow these steps:
 
-    Access the Command Prompt. It is easily accessed from the toolbar by clicking Start >
-    Run. In the Open field type cmd and hit Enter.
-    Change the command prompt to the location of the toolkit. For example:
-    c:\s1000DToolkit1.0
-    To build the command line jar, type "ant" and press Enter. To build the gui jar, type "ant
-    guibuild" and press Enter.
+1. Access the Command Prompt. It is easily accessed from the toolbar by clicking Start > Run. In the Open field type cmd and hit Enter.
+1. Change the command prompt to the location of the toolkit. For example: c:\s1000DToolkit1.0
+1. To build the command line jar, type "ant" and press Enter. To build the gui jar, type "ant guibuild" and press Enter.
 
 Once the build is complete rerun the toolkit and publish the output. The changes will be evident
 in the published output.
