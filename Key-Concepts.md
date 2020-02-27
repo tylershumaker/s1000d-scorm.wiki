@@ -145,7 +145,7 @@ index of 17. The highlighted DM in the figure is:
 
 Figure 2.2.6: Web Mobile Output
 
-The transformed menu page and data modules are wrapped in the JQuery Mobile ―page‖
+The transformed menu page and data modules are wrapped in the JQuery Mobile "page"
 structure that allows for the application of the Jquery Mobile Framework. The mobile web
 application output package contains all of the generated HTML pages, all referenced S1000D
 ICN files, the required Jquery Mobile JavaScript and CSS files, plus additional JavaScript and
