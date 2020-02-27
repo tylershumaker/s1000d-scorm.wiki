@@ -24,7 +24,7 @@ Currently developers create and maintain technical and training content in appli
 * Training content is often needlessly duplicated due to a lack of authoritative source and system traceability.
 * The costs of development and update of training are not factored into life cycle costs due to lack of standard processes tied to authoritative technical content.
 
-The Bridge Project will provide a collection of tools that will ―bridge‖ the technical data and learning content domains using S1000D as shared data specification. The Bridge tools will:
+The Bridge Project will provide a collection of tools that will "bridge" the technical data and learning content domains using S1000D as shared data specification. The Bridge tools will:
 
 * Provide an ability to integrate any learning content authoring tool with any authoritative source database.
 * Provide an ability to rapidly adjust learning content in response to changing system requirements.
