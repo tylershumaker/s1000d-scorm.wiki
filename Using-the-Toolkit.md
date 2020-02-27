@@ -17,19 +17,21 @@ ViewerApplication and xsd.
 
 #### 4.2.1. Viewer Application
 
-Figure 4.2.1 shows all the files required to render the data modules in the browser and to do the
+**Figure 4.2.1** shows all the files required to render the data modules in the browser and to do the
 SCORM API communication at runtime. Examples include APIWrapper.js, s1000d_4.xslt,
 navScript.js and SCO header images.
 
-Figure 4.2.1: Viewer Application Files
+![Page-26-Image-13](uploads/ba4f4f8036be3636c99c12d347c82593/Page-26-Image-13.png)  
+**Figure 4.2.1**: Viewer Application Files
 
 #### 4.2.2. XSD
 
-Figure 4.2.2 shows all of the IEEE Learning Object Metadata (LOM) schemas files, the ADL
+**Figure 4.2.2** shows all of the IEEE Learning Object Metadata (LOM) schemas files, the ADL
 SCORM schema files and IMS content package schema version IMS CP 1.1.4 (ADL and IMS
 schemas are highlighted).
 
-Figure 4.2.2: Schema Files
+![Page-27-Image-14](uploads/96abf130990b687712e159922252e15c/Page-27-Image-14.png)  
+**Figure 4.2.2: Schema Files**
 
 ### 4.3. Toolkit Local Files Needed for Mobile Web Application
 
@@ -38,21 +40,21 @@ mobiApp.
 
 #### 4.3.1. mobiApp
 
-Figure 4.3.1 shows all the files required to transform the SCPM and Data Modules into the
+**Figure 4.3.1** shows all the files required to transform the SCPM and Data Modules into the
 mobile web application output.
 
-Figure 4.3.1: Mobile Web Application Files
+![Page-28-Image-15](uploads/57740d93ec04e2953e95cc129d5a1739/Page-28-Image-15.png)  
+**Figure 4.3.1: Mobile Web Application Files**
 
 ### 4.4. Running the Toolkit, Command Line SCORM Transformation....................................................
 
 The Toolkit is also implemented into an application using command line interface. These are the
 instructions for running the Toolkit from the command line:
 
-    Click Start > Run from the toolbar.
-    Type cmd in the Open field.
-    Change the command prompt to the Toolkit location, e.g., c:\s1000DToolkit1.0.
-    Submit the command for SCORM, mobile web application or PDF, as provided in the
-    following subsections.
+1. Click Start > Run from the toolbar.
+1. Type cmd in the Open field.
+1. Change the command prompt to the Toolkit location, e.g., c:\s1000DToolkit1.0.
+1. Submit the command for SCORM, mobile web application or PDF, as provided in the following subsections.
 
 Confirmation messages will be displayed when the Toolkit processing completes successfully.
 #### 4.4.1. SCORM Command
@@ -81,7 +83,7 @@ Here is the command syntax for the mobile web application output:
 
 java –jar Toolkit.jar “<scpm location>” “<resource package directory>” <–mobileperformancesupport | - mobilecourse> “<output directory>”
 
-Mobile web application examples:
+**Mobile web application examples:**
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – mobileperformancesupport
 
@@ -93,7 +95,7 @@ Here is the command syntax for PDF output:
 
 java –jar Toolkit.jar “<scpm location>” “resource package directory”> <–pdfstudent | -pdfinstructor> “<output directory>”
 
-PDF examples:
+**PDF examples:**
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" - pdfstudent
 
@@ -185,6 +187,7 @@ error messages will be saved in the directory "s1000DToolkit1.0/logs" to files n
 the Toolkit.
 
 When the Bike sample course is uploaded to a SCORM Conformant LMS and run, it will display
-the Bike course. Figure 4.5 is a screenshot of one of the content screens.
+the Bike course. **Figure 4.5 **is a screenshot of one of the content screens.
 
-Figure 4.5: Bike Sample Course
+![Page-31-Image-16](uploads/85d2c1f6ec246ce2c71e21fe62f2cf6e/Page-31-Image-16.png)  
+**Figure 4.5: Bike Sample Course**
