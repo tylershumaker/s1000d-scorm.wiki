@@ -39,7 +39,7 @@ Installing the JDK on Windows:
 To obtain the latest version of the Oracle JDK, enter the URL
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-    Locate the ―Download JDK‖ button to download the latest version. (The Toolkit was
+    Locate the "Download JDK" button to download the latest version. (The Toolkit was
     built using Java SE 8 or 11).
     Select the appropriate platform and language for your system. (Accept the License
     Agreements and complete all necessary forms on the site)
