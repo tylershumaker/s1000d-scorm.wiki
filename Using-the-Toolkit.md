@@ -187,7 +187,7 @@ error messages will be saved in the directory "s1000DToolkit1.0/logs" to files n
 the Toolkit.
 
 When the Bike sample course is uploaded to a SCORM Conformant LMS and run, it will display
-the Bike course. **Figure 4.5 **is a screenshot of one of the content screens.
+the Bike course. **Figure 4.5**  is a screenshot of one of the content screens.
 
 ![Page-31-Image-16](uploads/85d2c1f6ec246ce2c71e21fe62f2cf6e/Page-31-Image-16.png)  
 **Figure 4.5: Bike Sample Course**
