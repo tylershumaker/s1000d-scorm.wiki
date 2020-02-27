@@ -38,6 +38,10 @@ OUTPUT_DIRECTORY - String containing the output directory of the toolkit.
 MOBLIE_FILES_TO_DELETE - An ArrayList containing the paths to the files that need to be
 deleted after a successful run of the mobile output.
 
+XAPI_ENDPOINT - A String that specifies the URL of your xAPI endpoint (optional).
+
+XAPI_AUTH - A String that specifies the authorization credentials for your xAPI endpoint. The format is "username:password". (optional).
+
 ### 5.3. Controller
 
 The Controller class is the initial start of the Toolkit where the parameters (SCMP, resource
