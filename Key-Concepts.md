@@ -7,7 +7,8 @@ Common Source Database (CSDB) and produces a SCORM content package, mobile web
 application or PDF output. The input files consist of a SCORM Content Package Module
 (SCPM) and referenced S1000D data modules.
 
-Figure 2.1: Conceptual Model of Toolkit Usage to Produce SCORM Content Package
+![Page-11-Image-2](uploads/f52b6d66e116a10b866ddd287e630a6d/Page-11-Image-2.png)  
+**Figure 2.1: Conceptual Model of Toolkit Usage to Produce SCORM Content Package**
 
 For SCORM, the Toolkit transforms the SCPM input file into a SCORM IMS Manifest and
 creates SCOs from the S1000D data modules. These outputs are packaged into the SCORM
@@ -16,7 +17,8 @@ the Toolkit transforms the SCPM and referenced S1000D data modules into html fil
 be hosted as a mobile web application. Figure 2.2 illustrates mobile web application
 transformations. PDF support will be delivered in a future release.
 
-Figure 2.2: Conceptual Model of Toolkit Usage to Produce Mobile Web Output
+![Page-11-Image-3](uploads/78718088b77af1e34d61782e1e1c4834/Page-11-Image-3.png)  
+**Figure 2.2: Conceptual Model of Toolkit Usage to Produce Mobile Web Output**
 
 ### 2.2. Toolkit Building Blocks
 
@@ -129,7 +131,7 @@ See also:
 The Toolkit creates the web application output package according to the authoritative structure
 of the SCPM. To create the mobile web application menu page, the Toolkit uses an XSLT to
 transform the SCPM into a home HTML (index.htm) and then places it within an output
-directory, as shown in Figure 2.2.6. The home HTML contains a menu. For each scoEntry
+directory, as shown in **Figure 2.2.6.** The home HTML contains a menu. For each scoEntry
 element in the SCPM, a clickable item is created in the menu. Since a scoEntry is a collection of
 DMs, when a user clicks a menu item at runtime, the web application will display the content of
 all the DMs, each in its own page, navigated sequentially. The order of DMs displayed to the
@@ -137,13 +139,12 @@ user is the order in which they are referenced in the SCPM.
 
 To create each individual web application page, the Toolkit transforms each DM into an
 individual HTML page and places each one into a directory associated with its parent scoEntry,
-according to the SCPM. The naming convention for a transformed DM is: .htm. Each scoEntry is indexed with a number and can contain one or more DMs. For
-example, Figure 2.2.6 shows four transformed DMs placed within a scoEntry directory with an
-index of 17. The highlighted DM in the figure is:
+according to the SCPM. The naming convention for a transformed DM is: .htm. Each scoEntry is indexed with a number and can contain one or more DMs. For example, **Figure 2.2.6.** shows four transformed DMs placed within a scoEntry directory with an index of 17. The highlighted DM in the figure is:
 
 17/ DMC-S1000DBIKE-AAA-D00- 00 - 00 - 00AA-100A-A-T2GC_0 01 - 00_EN-US.xml.htm
 
-Figure 2.2.6: Web Mobile Output
+![Page-15-Image-4](uploads/b10a04a3e0bfcc001d2a03ab62c88cba/Page-15-Image-4.png)  
+**Figure 2.2.6: Web Mobile Output**
 
 The transformed menu page and data modules are wrapped in the JQuery Mobile "page"
 structure that allows for the application of the Jquery Mobile Framework. The mobile web
