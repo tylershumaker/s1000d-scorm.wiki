@@ -66,6 +66,10 @@ java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06
 
 java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – scormhtml "C:\myFolder"
 
+xAPI examples (use only if configuring an xAPI endpoint) :
+
+java -jar Toolkit.jar "C:\s1000DToolkit1.0\examples\bike_SCPM\SMC-S1000DBIKE- 06RT9-00001-00.xml" "C:\s1000DToolkit1.0\examples\bike_resource_package" – scormhtml "C:\myFolder" "https://lrs.org/xapi/" "user:password"
+
 #### 4.4.2. Mobile Web Application Command
 
 Here is the command syntax for the mobile web application output: 
