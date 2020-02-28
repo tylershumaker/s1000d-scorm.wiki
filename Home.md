@@ -1,6 +1,4 @@
 # S1000D Transformation Toolkit
-#### VERSION 4.0
-
 
 * [[Introduction|Introduction]]
 * [[Key Concepts|Key Concepts]]
