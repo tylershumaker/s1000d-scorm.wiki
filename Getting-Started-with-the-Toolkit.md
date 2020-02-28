@@ -139,7 +139,7 @@ environment. Here are the steps to run the GUI and create the desired output.
 ToolkitGUI.jar to reveal the GUI. For this example, the output selection is SCORM Content
 Package. For other outputs, make a different selection. See **Figure 3.3a.**
 
-![Page-20-Image-6](uploads/9ab9daf1dd5133cf154bcee15e0ae99d/Page-20-Image-6.png)  
+![3.3](uploads/7702ddad21b1595e900a7638ee0da4fd/3.3.PNG)  
 **Figure 3.3a: Toolkit GUI**
 
 **Step 2:** Click the browse button to search for the SCPM. Select the SCPM XML file and click
@@ -165,7 +165,7 @@ output of the toolkit will be written to this directory.
 GUI. Now click Run. The Toolkit will create the IMS Manifest and the content package. **Figure
 3.3d** shows the results of the successful run.
 
-![Page-22-Image-9](uploads/d065aa5abc5567bbd80ffbfa825df9a7/Page-22-Image-9.png)  
+![3.3d](uploads/0f06fe53af61eeaaa87110693b05d2a7/3.3d.PNG)    
 **Figure 3.3d: Toolkit Successful Run**
 
 The Toolkit has now created a logs directory and selected output format. The SCORM output is
