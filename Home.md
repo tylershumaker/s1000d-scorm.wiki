@@ -3,7 +3,7 @@
 
 
 * [[Introduction|Introduction]]
-* [[[Key Concepts|Key Concepts]]
+* [[Key Concepts|Key Concepts]]
 * [[Getting Started|Getting Started with the Toolkit]]
 * [[Toolkit Utilization|Using the Toolkit]]
 * [[Toolkit Integration|Integrating the Toolkit]]
